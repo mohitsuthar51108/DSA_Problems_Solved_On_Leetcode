@@ -34,9 +34,9 @@
 
 ### 📊 Submission Statistics
 - **Language:** `java`
-- **Runtime:** `0 ms`
-- **Memory:** `N/A`
-- **Submission Date:** Sun, 27 Dec 2026 05:33:30 GMT
+- **Runtime:** `1 ms` (Beats **99.81%**)
+- **Memory:** `46.89 MB` (Beats **99.81%**)
+- **Submission Date:** Sun, 27 Dec 2026 06:13:30 GMT
 
 ---
 *Auto-synced with [LeetGitSyncPro](https://synccode-pro.pages.dev/)*
