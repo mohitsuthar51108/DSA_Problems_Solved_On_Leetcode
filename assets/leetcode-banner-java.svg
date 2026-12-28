@@ -39,7 +39,7 @@
 <!-- name block -->
 <text class="mono" x="255" y="85" font-size="12" letter-spacing="5" fill="#c9a86a">LEETCODE PROFILE</text>
 <text class="sans" x="255" y="143" font-size="54" font-weight="800" fill="url(#nm)" filter="url(#g)">Mohit Suthar</text>
-<text class="mono" x="255" y="171" font-size="14" fill="#b9b0a2">@IQ4F840Csl</text>
+<text class="mono" x="255" y="171" font-size="14" fill="#b9b0a2">@mohitsuthar51108</text>
 
 <!-- pills -->
 <rect x="255" y="194" width="153" height="31" rx="15.5" fill="#3a2a10" stroke="#a8721c"/>
